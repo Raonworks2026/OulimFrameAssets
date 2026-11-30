@@ -1,19 +1,20 @@
-# Oulim Frame 글꼴
+# Oulim Frame 받기 파일
 
-Oulim Frame 앱이 **사용자가 그 글꼴을 고를 때만** 받는 액자용 글꼴이에요. 앱에 넣은 6종 밖의 27종이에요.
+Oulim Frame 앱이 **사용자가 고를 때만** 받는 글꼴 · 장식 테두리 · 바깥 틀이에요. 앱에는 기본 몇 종만 넣고, 늘어나는 것은 여기서 받아요.
 
-- 글꼴 파일은 이 저장소의 **Release** 에 올려요 (git 에는 넣지 않아요)
-  - 받는 주소: `https://github.com/Raonworks2026/OulimFrameFonts/releases/download/<판>/<id>.ttf`
-  - 목록 · 크기 · SHA-256: [`manifest.json`](manifest.json) (Release 에도 같은 파일)
-- 앱은 받은 파일의 SHA-256 을 `manifest.json` 과 견주고, 기기 안에 두고 다시 받지 않아요. 받을 때 기기 정보를 보내지 않아요
+- 목록: [`catalog.json`](catalog.json) — 항목마다 id · 종류(`font` · `border` · `frame`) · 이름 · 묶음 · Release · 파일 · 크기 · SHA-256 · `pro`
+- 파일은 이 저장소의 **Release** 에 올려요 (git 에는 넣지 않아요)
+  - 받는 주소: `https://github.com/Raonworks2026/OulimFrameAssets/releases/download/<release>/<file>`
+  - 글꼴 — Release `v1` (목록 원본 [`manifest.json`](manifest.json)) · 테두리 · 틀 — Release `decor-v1` (값 JSON + 썸네일 PNG)
+- 앱은 고르기 화면을 열 때 목록과 썸네일을, 항목을 누를 때 그 파일만 받아요. 받은 파일의 SHA-256 을 목록과 견주고 기기 안에 두어 다시 받지 않아요. 받을 때 기기 · 사용자 정보는 보내지 않아요
+- `pro: true` 항목은 앱의 Oulim Frame Pro 에서 열려요 (앱 안 잠금)
 
 ## 라이선스
 
-모든 글꼴은 **SIL Open Font License 1.1** 이에요 (원본: [google/fonts](https://github.com/google/fonts) `ofl/`). 글꼴마다 라이선스 글은 [`licenses/`](licenses/).
-한글 글꼴은 앱에 필요한 글자(한글 음절 · 자모 · 라틴 · 문장부호 · 템플릿 한자 몇 자)만 남기고 줄였어요 — 바꾼 판이라 OFL 에 따라 같은 라이선스로 배포해요.
-글꼴 자체를 따로 팔지 않아요.
+- 글꼴은 모두 **SIL Open Font License 1.1** 이에요 (원본: [google/fonts](https://github.com/google/fonts) `ofl/`). 글꼴마다 라이선스 글은 [`licenses/`](licenses/). 한글 글꼴은 필요한 글자만 남겨 줄인 바꾼 판이라 OFL 에 따라 같은 라이선스로 배포해요. 글꼴 자체를 따로 팔지 않아요
+- 장식 테두리 · 바깥 틀은 Oulim 이 새로 그린 것이에요 (전통 문양을 바탕으로)
 
-## 만드는 법
+## 판 규칙
 
-원본을 google/fonts 에서 받아 굵기를 고정(가변 글꼴)하고 줄여요 — Oulim Frame 저장소의 글꼴 스크립트로 (fontTools).
-판을 바꿀 때는 새 Release(`v2` …)를 만들고 `manifest.json` 의 `version` 을 올려요. 이미 낸 Release 의 파일은 바꾸지 않아요.
+이미 낸 Release 의 파일은 바꾸지 않아요. 바꾸거나 더할 때는 새 Release(`v2` · `decor-v2` …)를 만들고 `catalog.json` 의 그 항목만 새 Release 로 가리켜요.
+앱이 모르는 새 그리기 종류가 생기면 그 항목에 `minApp` 을 올려 옛 앱에서는 숨겨요.

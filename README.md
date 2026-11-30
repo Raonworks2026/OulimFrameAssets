@@ -3,7 +3,7 @@
 Oulim Frame 앱이 **사용자가 고를 때만** 받는 글꼴 · 장식 테두리 · 바깥 틀이에요. 앱에는 기본 몇 종만 넣고, 늘어나는 것은 여기서 받아요.
 
 - 목록: [`catalog.json`](catalog.json) — 항목마다 id · 종류(`font` · `border` · `frame`) · 이름 · 묶음 · Release · 파일 · 크기 · SHA-256 · `pro`
-- 파일은 이 저장소의 **Release** 에 올려요 (git 에는 넣지 않아요)
+- 파일은 이 저장소의 **Release** 에 올려요 (git 에는 넣지 않아요) — 글꼴 `v1` · 테두리 · 틀 `decor-v1` · AI 모델 `models-v1`
   - 받는 주소: `https://github.com/Raonworks2026/OulimFrameAssets/releases/download/<release>/<file>`
   - 글꼴 — Release `v1` (목록 원본 [`manifest.json`](manifest.json)) · 테두리 · 틀 — Release `decor-v1` (값 JSON + 썸네일 PNG)
 - 앱은 고르기 화면을 열 때 목록과 썸네일을, 항목을 누를 때 그 파일만 받아요. 받은 파일의 SHA-256 을 목록과 견주고 기기 안에 두어 다시 받지 않아요. 받을 때 기기 · 사용자 정보는 보내지 않아요
@@ -13,6 +13,10 @@ Oulim Frame 앱이 **사용자가 고를 때만** 받는 글꼴 · 장식 테두
 
 - 글꼴은 모두 **SIL Open Font License 1.1** 이에요 (원본: [google/fonts](https://github.com/google/fonts) `ofl/`). 글꼴마다 라이선스 글은 [`licenses/`](licenses/). 한글 글꼴은 필요한 글자만 남겨 줄인 바꾼 판이라 OFL 에 따라 같은 라이선스로 배포해요. 글꼴 자체를 따로 팔지 않아요
 - 장식 테두리 · 바깥 틀은 Oulim 이 새로 그린 것이에요 (전통 문양을 바탕으로)
+- **AI 모델** (Release `models-v1`) — 모두 **Apache License 2.0** ([`licenses/Apache-2.0.txt`](licenses/Apache-2.0.txt)). 앱은 기기 안에서만 돌려요 (사진은 밖으로 나가지 않아요)
+  - `subject-u2netp-*` — U²-Net 작은 판(u2netp, xuebinqin/U-2-Net). 바꾼 것: 입력을 320×320 으로 고정해 단순화(onnxsim) · LiteRT 로 변환(onnx2tf, float16)
+  - `skin-selfie-multiclass-*` — Google MediaPipe Selfie Multiclass Segmenter. 바꾼 것: ONNX 로 변환(tf2onnx, 개발 창용) · float16 LiteRT 로 다시 저장(onnx2tf)
+  - 변환 뒤 원본과 출력 차이를 확인했어요 (float32 ≤ 0.0001 · float16 ≤ 0.01)
 
 ## 판 규칙
 

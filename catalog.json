@@ -555,6 +555,50 @@
    "sha256": "8c99e579ffd59eb0cea6d86197bf06822dd4b60bb015ae78132efcaa04dddc81",
    "pro": true,
    "preview": "preview-frame-goldLine.png"
+  },
+  {
+   "id": "subject",
+   "kind": "model",
+   "name": "배경 지우기 (U²-Net 작은 판)",
+   "release": "models-v1",
+   "file": "subject-u2netp-fp16.tflite",
+   "size": 2351420,
+   "sha256": "a7e5136001ac05a83f82e8b7d2fe1076e1ece9983d24c48b0fb4ccb7e171eeac",
+   "format": "tflite",
+   "license": "Apache-2.0"
+  },
+  {
+   "id": "subject",
+   "kind": "model",
+   "name": "배경 지우기 (U²-Net 작은 판)",
+   "release": "models-v1",
+   "file": "subject-u2netp.onnx",
+   "size": 4602450,
+   "sha256": "a4a451aaa9244945d949ccc1d99cede1bfc16b70b508a20a91d46f7dea3161f6",
+   "format": "onnx",
+   "license": "Apache-2.0"
+  },
+  {
+   "id": "skin",
+   "kind": "model",
+   "name": "피부 영역 (MediaPipe 셀피 멀티클래스)",
+   "release": "models-v1",
+   "file": "skin-selfie-multiclass-fp16.tflite",
+   "size": 8211592,
+   "sha256": "da6880a724f20de2816752b79fb0357bd6d15a1d1bf08aeb83c9373a2ffbc065",
+   "format": "tflite",
+   "license": "Apache-2.0"
+  },
+  {
+   "id": "skin",
+   "kind": "model",
+   "name": "피부 영역 (MediaPipe 셀피 멀티클래스)",
+   "release": "models-v1",
+   "file": "skin-selfie-multiclass.onnx",
+   "size": 16503827,
+   "sha256": "7ae39d8529158990a11e21341af3ec338ae9e8a3ee8d12c6ba00f0e75cf41c8b",
+   "format": "onnx",
+   "license": "Apache-2.0"
   }
  ]
 }

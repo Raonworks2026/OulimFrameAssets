@@ -811,6 +811,17 @@
    "license": "Apache-2.0"
   },
   {
+   "id": "subject",
+   "kind": "model",
+   "name": "배경 지우기 (U²-Net 작은 판)",
+   "release": "models-v3",
+   "file": "subject-u2netp-fp16.mlmodel",
+   "size": 2273617,
+   "sha256": "b89347ad6fc06cd31a5142e64be433bda7c1b163eaad3f0c99a561ad55dc28d5",
+   "format": "mlmodel",
+   "license": "Apache-2.0"
+  },
+  {
    "id": "skin",
    "kind": "model",
    "name": "피부 영역 (MediaPipe 셀피 멀티클래스)",
@@ -833,6 +844,17 @@
    "license": "Apache-2.0"
   },
   {
+   "id": "skin",
+   "kind": "model",
+   "name": "피부 영역 (MediaPipe 셀피 멀티클래스)",
+   "release": "models-v3",
+   "file": "skin-selfie-multiclass-fp16.mlmodel",
+   "size": 8160462,
+   "sha256": "e80ba25bfc1476bbb07793dfd86403071983d37244ac6852b82580e93accb0be",
+   "format": "mlmodel",
+   "license": "Apache-2.0"
+  },
+  {
    "id": "face",
    "kind": "model",
    "name": "얼굴 찾기 (MediaPipe BlazeFace)",
@@ -852,6 +874,17 @@
    "size": 418463,
    "sha256": "b23918cfcde2e06b6564e7952c1c46670e722752dc41379e1fcaa20046d97795",
    "format": "onnx",
+   "license": "Apache-2.0"
+  },
+  {
+   "id": "face",
+   "kind": "model",
+   "name": "얼굴 찾기 (MediaPipe BlazeFace)",
+   "release": "models-v3",
+   "file": "face-blazeface-fp16.mlmodel",
+   "size": 209121,
+   "sha256": "541c8456526ef84abbe8e7682a9156fa1f7883a28460d979f80f68de48195b75",
+   "format": "mlmodel",
    "license": "Apache-2.0"
   }
  ]

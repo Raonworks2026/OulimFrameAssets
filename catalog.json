@@ -755,6 +755,28 @@
    "sha256": "7ae39d8529158990a11e21341af3ec338ae9e8a3ee8d12c6ba00f0e75cf41c8b",
    "format": "onnx",
    "license": "Apache-2.0"
+  },
+  {
+   "id": "face",
+   "kind": "model",
+   "name": "얼굴 찾기 (MediaPipe BlazeFace)",
+   "release": "models-v2",
+   "file": "face-blazeface-fp16.tflite",
+   "size": 229746,
+   "sha256": "b4578f35940bf5a1a655214a1cce5cab13eba73c1297cd78e1a04c2380b0152f",
+   "format": "tflite",
+   "license": "Apache-2.0"
+  },
+  {
+   "id": "face",
+   "kind": "model",
+   "name": "얼굴 찾기 (MediaPipe BlazeFace)",
+   "release": "models-v2",
+   "file": "face-blazeface.onnx",
+   "size": 418463,
+   "sha256": "b23918cfcde2e06b6564e7952c1c46670e722752dc41379e1fcaa20046d97795",
+   "format": "onnx",
+   "license": "Apache-2.0"
   }
  ]
 }

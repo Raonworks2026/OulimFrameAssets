@@ -12,6 +12,7 @@ Oulim Frame 앱이 **사용자가 고를 때만** 받는 글꼴 · 장식 테두
 ## 라이선스
 
 - 글꼴은 모두 **SIL Open Font License 1.1** 이에요 (원본: [google/fonts](https://github.com/google/fonts) `ofl/`). 글꼴마다 라이선스 글은 [`licenses/`](licenses/). 한글 글꼴은 필요한 글자만 남겨 줄인 바꾼 판이라 OFL 에 따라 같은 라이선스로 배포해요. 글꼴 자체를 따로 팔지 않아요
+- **조선궁서체** (Release `fonts-v4`) — 조선일보 전용서체. 개인 · 기업 무료, 배포된 형태 그대로만 써요 — 그래서 **원본 파일을 줄이거나 고치지 않고 그대로** 올렸어요 (zip 안의 `ChosunGs.TTF` 를 이름만 바꿔서). 대가를 받지 않아요(무료, Pro 아님). 원문은 [`licenses/Chosun-Fonts.txt`](licenses/Chosun-Fonts.txt)
 - 장식 테두리 · 바깥 틀은 Oulim 이 새로 그린 것이에요 (전통 문양을 바탕으로)
 - **AI 모델** (Release `models-v1`) — 모두 **Apache License 2.0** ([`licenses/Apache-2.0.txt`](licenses/Apache-2.0.txt)). 앱은 기기 안에서만 돌려요 (사진은 밖으로 나가지 않아요)
   - `subject-u2netp-*` — U²-Net 작은 판(u2netp, xuebinqin/U-2-Net). 바꾼 것: 입력을 320×320 으로 고정해 단순화(onnxsim) · LiteRT 로 변환(onnx2tf, float16)

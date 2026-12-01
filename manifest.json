@@ -831,6 +831,19 @@
    "license": "OFL-1.1",
    "licenseFile": "licenses/OFL-kaiseidecol.txt",
    "source": "https://github.com/google/fonts/tree/main/ofl/kaiseidecol"
+  },
+  {
+   "id": "chosunGungseo",
+   "name": "조선궁서체",
+   "group": "brush",
+   "release": "fonts-v4",
+   "file": "chosunGungseo.ttf",
+   "size": 9260104,
+   "sha256": "4e191bc30d23ce34797dcaf7a0965dedd67a2d85cc5dd87325ee96626cba7bea",
+   "weight": 400,
+   "license": "Chosun",
+   "licenseFile": "licenses/Chosun-Fonts.txt",
+   "source": "https://event.chosun.com/100/100font.html"
   }
  ]
 }

@@ -21,6 +21,7 @@ Oulim Frame 앱이 **사용자가 고를 때만** 받는 글꼴 · 장식 테두
   - 변환 뒤 원본과 출력 차이를 확인했어요 (float32 ≤ 0.0001 · float16 ≤ 0.01)
   - `*.mlmodel` (Release `models-v3`) — iOS 판. 위 ONNX 를 Core ML 로 바꿨어요 (onnx2torch → coremltools, 입력 · 출력을 NHWC 로 감쌈 · 무게 float16). 실제 사진에서 ONNX 와 견줘 확인했어요 (피부 클래스 · 피사체 마스크 일치 99.5% 이상)
   - `depth-anything-v2-small-int8.tflite` · `.onnx` (Release `models-v4`) — 거리 재기. [Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2) **Small** (Apache-2.0) 을 int8 로 줄였어요
+  - `depth-anything-v2-small-252-int8.tflite` (Release `models-v7`) — 입력을 252 로 줄인 Android 판. 라이선스는 위와 같아요
   - `depth-anything-v2-small-int8.mlmodel` (Release `models-v5`) — 거리 재기의 iOS 판. ONNX 를 Core ML 로 바꾸고 큰 무게만 int8 로 줄였어요. 견본 사진 12장에서 원본과 상관 0.9997 이상
 
 ## 판 규칙
